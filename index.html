@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>زبونك أونلاين - منيو ومتاجر أونلاين للمحلات</title>
+<style>
+:root{--c:#0f766e;--d:#064e3b;--bg:#f6f7f4;--t:#1c1917;--g:#25d366}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--t);line-height:1.7}
+header{background:linear-gradient(160deg,var(--d),var(--c));color:#fff;padding:36px 18px 44px;text-align:center}
+header h1{font-size:30px}
+header p{margin:10px auto 18px;max-width:480px;opacity:.95}
+.wa{display:inline-block;background:var(--g);color:#fff;text-decoration:none;font-weight:bold;padding:13px 26px;border-radius:30px;font-size:17px}
+section{padding:26px 16px;max-width:760px;margin:auto}
+h2{font-size:22px;margin-bottom:14px;color:var(--d)}
+.grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:600px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:#fff;border-radius:14px;padding:16px;box-shadow:0 1px 6px #0001}
+.card h3{font-size:17px;margin-bottom:4px}
+.card p{font-size:14px;color:#57534e}
+.price{display:block;margin-top:8px;font-weight:bold;color:var(--c)}
+.steps{counter-reset:s;list-style:none}
+.steps li{counter-increment:s;background:#fff;border-radius:12px;padding:12px 50px 12px 12px;margin-bottom:10px;position:relative}
+.steps li:before{content:counter(s);position:absolute;right:12px;top:12px;background:var(--c);color:#fff;width:28px;height:28px;border-radius:50%;text-align:center;line-height:28px;font-weight:bold}
+.ex{display:block;text-decoration:none;color:inherit}
+.ex b{color:var(--c)}
+.cta{text-align:center;background:#fff;border-radius:16px;padding:22px 14px}
+footer{text-align:center;padding:18px;font-size:13px;color:#78716c}
+.fab{position:fixed;bottom:14px;left:14px;background:var(--g);color:#fff;text-decoration:none;padding:12px 18px;border-radius:30px;font-weight:bold;box-shadow:0 3px 10px #0004}
+</style>
+</head>
+<body>
+<header>
+<h1>زبونك أونلاين</h1>
+<div style="opacity:.85;font-size:15px;margin-top:4px">بواسطة عبدالعزيز</div>
+<p>بعمل للمحلات منيو ومتجر أونلاين بسلة طلبات، والزبون يبعت الطلب على واتساب المحل في ثواني.</p>
+<a class="wa" href="https://wa.me/201287310252?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%86%D9%8A%D9%88%20%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%D9%84%D9%84%D9%85%D8%AD%D9%84">كلمني على واتساب</a>
+</header>
+
+<section>
+<h2>إيه اللي أقدر أعمله لمحلك</h2>
+<div class="grid" id="services"></div>
+</section>
+
+<section>
+<h2>أمثلة من شغلي</h2>
+<div class="grid">
+<a class="card ex" href="https://files.instinct.com/7fpii2itqg2z"><h3>منيو مطعم أونلاين</h3><p>أصناف بالأسعار، سلة طلبات، وزرار يبعت الطلب كامل على واتساب. <b>افتح المثال</b></p></a>
+<div class="card"><h3>صفحة محل تانية</h3><p>تقدر تطلب نفس الفكرة لمحل ملابس أو مكتبة أو أي نشاط.</p></div>
+</div>
+</section>
+
+<section>
+<h2>إزاي نشتغل</h2>
+<ol class="steps">
+<li>تبعتلي اسم المحل والأصناف والأسعار على واتساب.</li>
+<li>أجهزلك الصفحة وتشوفها وتقولي التعديلات.</li>
+<li>تستلم اللينك وتحطه على صفحتك وفي بايو إنستجرام.</li>
+</ol>
+</section>
+
+<section>
+<div class="cta">
+<h2>جاهز نبدأ؟</h2>
+<p style="margin-bottom:14px">ابعتلي اسم المحل وإحنا نبدأ.</p>
+<a class="wa" href="https://wa.me/201287310252">واتساب: 01287310252</a>
+</div>
+</section>
+
+<footer>© زبونك أونلاين - بواسطة عبدالعزيز</footer>
+<a class="fab" href="https://wa.me/201287310252">واتساب</a>
+
+<script>
+/* عدّل الخدمات والأسعار من هنا. السعر "" يعني يختفي. */
+var SERVICES=[
+{n:"منيو أو متجر أونلاين",d:"سلة طلبات وأزرار واتساب، شغال على الموبايل.",p:"من 250 جنيه"},
+{n:"QR code للمنيو",d:"يتحط على الترابيزة أو الفاترينة.",p:"من 25 جنيه"},
+{n:"QR تقييم جوجل ماب",d:"زبونك يمسحه ويقيّم محلك على جوجل، ومطبوع عليه \"قيّمنا على جوجل\".",p:"من 40 جنيه"},
+{n:"فيديو ترويجي",d:"فيديو قصير للأكلة أو المنتج.",p:"من 150 جنيه"},
+{n:"بوستات وعروض",d:"تصميم وكابشنز لفيسبوك وإنستجرام.",p:"من 50 جنيه للبوست"},
+{n:"ردود جاهزة للزباين",d:"ردود على الرسايل والتقييمات.",p:"من 50 جنيه"},
+{n:"تصميم لوجو",d:"لوجو بسيط يليق باسم المحل.",p:"من 100 جنيه"},
+{n:"تحديث المنيو شهرياً",d:"تعديل الأسعار والأصناف الجديدة.",p:"من 50 جنيه في الشهر"}
+];
+var h="";
+SERVICES.forEach(function(s){h+='<div class="card"><h3>'+s.n+'</h3><p>'+s.d+'</p>'+(s.p?'<span class="price">'+s.p+'</span>':'')+'</div>'});
+document.getElementById("services").innerHTML=h;
+</script>
+</body>
+</html>
