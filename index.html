@@ -175,7 +175,8 @@ body.th-stars .card2,body.th-stars .sv{background:#10173fdd;color:#f3c969}body.t
 #stx i:nth-of-type(1){left:70%;animation-delay:.5s}#stx i:nth-of-type(2){left:40%;animation-delay:2.6s;animation-duration:7s}#stx i:nth-of-type(3){left:95%;animation-delay:4.3s;animation-duration:8s}#stx i:nth-of-type(4){left:20%;animation-delay:5.5s;animation-duration:9s}
 @keyframes shs{0%{opacity:0;transform:translate(0,0) rotate(35deg)}4%{opacity:1}16%{opacity:0;transform:translate(-320px,260px) rotate(35deg)}100%{opacity:0;transform:translate(-320px,260px) rotate(35deg)}}
 @media(prefers-reduced-motion:reduce){.sx1,.sx2,.sx3,#stx i{animation:none}}
-</style></head><body>
+</style><style>nav#nv{overflow-x:auto!important;overflow-y:hidden;-webkit-overflow-scrolling:touch;touch-action:pan-y;overscroll-behavior-x:contain;box-sizing:border-box;width:100%;max-width:100vw;min-width:0;cursor:grab}nav#nv button{flex:0 0 auto!important}nav#nv::-webkit-scrollbar{display:none}</style>
+</head><body>
 <div id="gate"><div class="gs">★</div><div class="gk">اضغط للتخطي · tap to skip</div></div><canvas id="trail"></canvas>
 <div id="pbar"><span>★ <span id="pst">0</span> <span data-k="pts"></span></span><button id="rmb" onclick="RMT()" aria-label="Ramadan">🏮</button><button id="mt" onclick="MU()">🔊</button><button id="qbt" onclick="QTM()">🌙</button></div>
 <div id="sw"><div><div style="font-size:50px">★</div><b data-k="shw"></b><p style="margin:8px 0">+50 <span data-k="pts"></span></p><b id="shc" dir="ltr" style="font-size:24px;color:var(--or)"></b><br><button class="sm" style="margin-top:12px" onclick="SH2()" data-k="ok2"></button></div></div>
@@ -2258,5 +2259,15 @@ NJ.t4={V4:V4,MENU:MENU,CFG:CFG,showOS:showOS,showGO:showGO,showGift:showGift,V3:
 L();TKH();
 
 RP();
+
+/* tab strip drag-scroll fix */
+(function(){var n=document.getElementById("nv");if(!n)return;var d=0,sx=0,sl=0,moved=0,lx=0,lt=0,vx=0,raf=0;
+function stop(){cancelAnimationFrame(raf)}
+n.addEventListener("pointerdown",function(e){if(e.pointerType=="mouse"&&e.button!=0)return;stop();d=1;moved=0;sx=e.clientX;lx=sx;lt=Date.now();vx=0;sl=n.scrollLeft});
+addEventListener("pointermove",function(e){if(!d)return;var dx=e.clientX-sx;if(Math.abs(dx)>6)moved=1;if(!moved)return;n.scrollLeft=sl-dx;var t=Date.now(),dt=t-lt;if(dt>0){vx=(e.clientX-lx)/dt;lx=e.clientX;lt=t}});
+function up(){if(!d)return;d=0;if(!moved)return;var v=vx*16;(function f(){if(Math.abs(v)<.4)return;n.scrollLeft-=v;v*=.94;raf=requestAnimationFrame(f)})()}
+addEventListener("pointerup",up);addEventListener("pointercancel",up);
+n.addEventListener("click",function(e){if(moved){e.stopPropagation();e.preventDefault();moved=0}},true);
+n.addEventListener("wheel",function(e){if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){n.scrollLeft+=e.deltaY;e.preventDefault()}},{passive:false})})();
 </script>
 </body></html>
